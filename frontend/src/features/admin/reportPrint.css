@@ -1,0 +1,18 @@
+.cp-print { display: none; }
+@media print {
+  body:has(> .cp-print) { background: white; }
+  body:has(> .cp-print) > :not(.cp-print) { display: none !important; }
+  .cp-print { display: block; font: 10pt/1.45 Arial, sans-serif; color: #102338; padding: 4mm; }
+  .cp-print header { color: #076960; border-bottom: 2pt solid; padding-bottom: 3mm; font-weight: bold; }
+  .cp-print h1 { font-size: 21pt; margin-top: 5mm; }
+  .cp-print h2 { font-size: 14pt; margin: 6mm 0 2mm; }
+  .cp-print .cp-summary { display: flex; margin: 5mm 0; font-size: 9pt; }
+  .cp-print .cp-summary div { width: 25%; border-left: 2pt solid #087b73; padding-left: 3mm; }
+  .cp-print strong { display: block; font-size: 17pt; }
+  .cp-print table { width: 100%; border-collapse: collapse; font-size: 8pt; }
+  .cp-print th, .cp-print td { padding: 2mm 0.6mm; text-align: right; border-bottom: 1px solid #b5c7cc; }
+  .cp-print tr > :first-child { text-align: left; width: 20%; overflow-wrap: anywhere; }
+  .cp-print tr { break-inside: avoid; }
+  .cp-print tbody tr:last-child { font-weight: bold; color: #076960; }
+  .cp-print footer { margin-top: 6mm; font-size: 9pt; }
+}
